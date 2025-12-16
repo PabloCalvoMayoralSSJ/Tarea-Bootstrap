@@ -108,10 +108,8 @@ hr {
     object-fit: cover;
 }
 
-/* REGLA ESPECÍFICA (LOGO): Se usa para imágenes cuadradas/logotipos para que NO se recorten */
 .card-img-top.logo-fit {
     object-fit: contain;
-    /* Opcional: Centrar el logo un poco más si hay mucho espacio blanco */
     padding: 10px; 
 }
 
@@ -131,9 +129,6 @@ hr {
     font-weight: 500;
 }
 
-/* =========================================
-   ESTILOS DE SECCIÓN SERVICIOS (#servicios)
-   ========================================= */
 
 .service-card {
     transition: all 0.3s ease;
@@ -151,9 +146,6 @@ hr {
     opacity: 0.8;
 }
 
-/* =========================================
-   ESTILOS DE SECCIÓN CONTACTO (#contacto)
-   ========================================= */
 
 #contacto {
     background-color: #343a40 !important;
