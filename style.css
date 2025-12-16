@@ -1,0 +1,185 @@
+/* =========================================
+   VARIABLES GLOBALES / PERSONALIZACIÓN DE TEMA
+   ========================================= */
+
+   :root {
+    --bs-primary: #17a2b8; /* Color principal (puedes cambiar este valor) */
+    --bs-primary-rgb: 23, 162, 184;
+}
+
+/* Aplicar la variable de color a los componentes de Bootstrap */
+.text-primary {
+    color: var(--bs-primary) !important;
+}
+.border-primary {
+    border-color: var(--bs-primary) !important;
+}
+.btn-primary {
+    background-color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
+}
+.btn-outline-primary {
+    color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
+}
+.btn-outline-primary:hover {
+    background-color: var(--bs-primary) !important;
+    color: #fff !important;
+}
+
+/* =========================================
+   ESTILOS GENERALES Y RESET
+   ========================================= */
+
+body {
+    padding-top: 80px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+section {
+    padding: 80px 0;
+}
+
+hr {
+    height: 4px;
+    opacity: 1;
+}
+
+/* =========================================
+   ESTILOS DE LA BARRA DE NAVEGACIÓN
+   ========================================= */
+
+.navbar {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link {
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--bs-primary) !important;
+}
+
+.nav-link.active {
+    color: var(--bs-primary) !important;
+    border-bottom: 2px solid var(--bs-primary); 
+}
+
+/* =========================================
+   ESTILOS DE LA SECCIÓN HERO (#inicio)
+   ========================================= */
+
+.hero {
+    min-height: calc(100vh - 80px);
+    display: flex; 
+    align-items: center; 
+}
+
+.hero img {
+    border: 5px solid #ffffff; 
+    transition: transform 0.3s ease;
+}
+
+.hero img:hover {
+    transform: scale(1.05); 
+}
+
+.hero h1 {
+    color: #343a40; 
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.hero .lead {
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+
+/* =========================================
+   ESTILOS DE SECCIÓN PORTAFOLIO (#proyectos)
+   ========================================= */
+
+/* REGLA GENERAL: Fija la altura y recorta (ideal para fotos de proyectos) */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* REGLA ESPECÍFICA (LOGO): Se usa para imágenes cuadradas/logotipos para que NO se recorten */
+.card-img-top.logo-fit {
+    object-fit: contain;
+    /* Opcional: Centrar el logo un poco más si hay mucho espacio blanco */
+    padding: 10px; 
+}
+
+#proyectos .card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#proyectos .card:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.badge {
+    margin-right: 5px;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+/* =========================================
+   ESTILOS DE SECCIÓN SERVICIOS (#servicios)
+   ========================================= */
+
+.service-card {
+    transition: all 0.3s ease;
+    border: 1px solid transparent !important;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border: 1px solid var(--bs-primary) !important;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+.service-card i {
+    color: var(--bs-primary);
+    opacity: 0.8;
+}
+
+/* =========================================
+   ESTILOS DE SECCIÓN CONTACTO (#contacto)
+   ========================================= */
+
+#contacto {
+    background-color: #343a40 !important;
+}
+
+#contacto .form-control {
+    background-color: #495057;
+    border: 1px solid #6c757d;
+    color: #ffffff;
+}
+
+#contacto .form-control:focus {
+    background-color: #495057;
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.25rem rgba(var(--bs-primary-rgb), 0.25);
+    color: #ffffff;
+}
+
+#contacto .form-label {
+    color: #adb5bd; 
+}
+
+#contacto .fab {
+    transition: color 0.3s ease;
+}
+
+#contacto .fab:hover {
+    color: #ffffff !important;
+}

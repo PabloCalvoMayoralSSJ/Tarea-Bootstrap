@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Portafolio - Pablo Calvo Mayoral</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <link rel="stylesheet" href="style.css" /> 
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Pablo Calvo Mayoral</a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Sobre mi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="inicio" class="hero bg-light py-5">
+        <div class="container-fluid text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <img
+                        src="https://i.blogs.es/2651f2/photo-output-337/500_333.jpeg"
+                        alt="Foto de Perfil"
+                        class="img-fluid rounded-circle mb-4 shadow-lg"
+                        style="width: 200px; height: 200px; object-fit: cover"
+                        data-aos="zoom-in" data-aos-delay="300"
+                    />
+
+                    <h1 class="display-4 fw-bold mb-3">
+                        ¡Hola! Soy Pablo Calvo Mayoral
+                    </h1>
+
+                    <p class="lead text-muted">
+                        Desarrollador Web Full-Stack
+                    </p>
+
+                    <div class="mt-4 d-grid gap-2 d-sm-block">
+                        <a href="#proyectos" class="btn btn-primary btn-lg px-4 me-sm-3">
+                            <i class="fas fa-laptop-code me-2"></i> Ver Proyectos
+                        </a>
+                        <a href="#contacto" class="btn btn-outline-secondary btn-lg px-4">
+                            <i class="fas fa-envelope me-2"></i> Contáctame
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="proyectos" class="py-5 bg-light" data-aos="fade-up">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col text-center">
+                    <h2 class="display-5 fw-bold text-dark">
+                        <i class="fas fa-laptop-code me-2 text-primary"></i> Mi Portafolio
+                    </h2>
+                    <hr class="w-25 mx-auto border-primary">
+                    <p class="lead text-muted">Explora mi experencia.</p>
+                </div>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-md-center">
+                
+                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://i0.wp.com/www.roboticole.com/wp-content/uploads/2024/02/Logo-Roboticole-sin-web.png?fit=2480%2C1143&ssl=1" class="card-img-top logo-fit" alt="Captura del Proyecto 1">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Roboticole</h5>
+                            <p class="card-text text-muted">
+                                Realice reparaciones de ordenadores y pruebas con arduino.
+                            </p>
+                            <span class="badge bg-info text-dark">Reparaciones</span>
+                            <span class="badge bg-info text-dark">Arduino</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://pbs.twimg.com/profile_images/1519925690308734976/1RAEs9kE_400x400.jpg" class="card-img-top logo-fit" alt="Captura del Proyecto 2">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">IES Isabel de Castilla</h5>
+                            <p class="card-text text-muted">
+                                Realice reparaciones de aulas y montaje de redes.
+                            </p>
+                            <span class="badge bg-success">Reparaciones</span>
+                            <span class="badge bg-success">Redes</span>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+    <section id="servicios" class="py-5" data-aos="fade-up">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col text-center">
+                    <h2 class="display-5 fw-bold text-dark">
+                        <i class="fas fa-handshake me-2 text-primary"></i> Sobre mi
+                    </h2>
+                    <hr class="w-25 mx-auto border-primary">
+                    <p class="lead text-muted">Soluciones de desarrollo que ofrezco.</p>
+                </div>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 text-center">
+                
+                <div class="col" data-aos="fade-right">
+                    <div class="card p-4 h-100 border-0 shadow-sm service-card">
+                        <i class="fas fa-desktop fa-3x mb-3 text-primary"></i>
+                        <h4 class="fw-bold">Desarrollo Front-End</h4>
+                        <p class="text-muted">
+                            Creación de interfaces de usuario modernas y responsivas utilizando las últimas versiones de HTML/CSS y JavaScript.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="col" data-aos="fade-right" data-aos-delay="200">
+                    <div class="card p-4 h-100 border-0 shadow-sm service-card">
+                        <i class="fas fa-cloud fa-3x mb-3 text-primary"></i>
+                        <h4 class="fw-bold">Bases de Datos & Cloud</h4>
+                        <p class="text-muted">
+                            Gestión de bases de datos relacionales SQL. Despliegue en AWS.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col" data-aos="fade-left">
+                    <div class="card p-4 h-100 border-0 shadow-sm service-card">
+                        <i class="fas fa-wrench fa-3x mb-3 text-primary"></i>
+                        <h4 class="fw-bold">Mantenimiento</h4>
+                        <p class="text-muted">
+                            Mejora de rendimiento, corrección de errores y reparacion de equipos.
+                        </p>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </section>
+    <section id="contacto" class="py-5 bg-dark text-white" data-aos="fade-up">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col text-center">
+                    <h2 class="display-5 fw-bold text-white">
+                        <i class="fas fa-envelope me-2 text-primary"></i> Contacto
+                    </h2>
+                    <hr class="w-25 mx-auto border-primary">
+                    <p class="lead text-muted">¿Tienes un proyecto en mente? Hablemos.</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    
+                    <form id="contactForm" class="needs-validation" novalidate>
+                        
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre Completo</label>
+                            <input type="text" class="form-control" id="nombre" required>
+                            <div class="invalid-feedback">
+                                Por favor, introduce tu nombre.
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="email" required>
+                            <div class="invalid-feedback">
+                                Por favor, introduce una dirección de correo válida.
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Asunto (Opcional)</label>
+                            <input type="text" class="form-control" id="asunto">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="5" required></textarea>
+                            <div class="invalid-feedback">
+                                Por favor, escribe un mensaje.
+                            </div>
+                        </div>
+
+                        <div class="d-grid mt-4">
+                            <button class="btn btn-primary btn-lg" type="submit">
+                                <i class="fas fa-paper-plane me-2"></i> Enviar Mensaje
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col text-center">
+                    <p class="lead text-muted mb-3">O encuéntrame en mis redes:</p>
+                    <a href="https://github.com/PabloCalvoMayoralSSJ" class="text-primary me-3" target="_blank">
+                        <i class="fab fa-github fa-2x"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000, 
+            once: true 
+        });
+    </script> 
+    
+    <script>
+        (function () {
+          'use strict'
+          
+          var form = document.getElementById('contactForm')
+          
+          form.addEventListener('submit', function (event) {
+            if (!form.checkValidity()) {
+              event.preventDefault() 
+              event.stopPropagation()
+            }
+            
+            form.classList.add('was-validated') 
+          }, false)
+        })()
+    </script>
+
+</body>
+</html>
